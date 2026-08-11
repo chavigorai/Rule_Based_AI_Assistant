@@ -35,15 +35,24 @@ Rule_Based_AI_Assistant/
 ├── password_generator.py
 ├── README.md
 └── .gitignore
-## ✨ Features
+## ▶️ How to Run
 
-- 👋 Personalized Greeting
-- 🕒 Date & Time Display
-- 🤖 AI Information
-- 🧮 Basic Calculator
-- 😂 Joke Generator
-- 🔐 Random Password Generator
-- 💪 Motivational Quotes
-- 🆘 Help Menu
-- 🚪 Exit Option
-- 📋 Interactive Command-Line Menu
+1. Clone the repository:
+
+```bash
+git clone https://github.com/chavigorai/Rule_Based_AI_Assistant.git
+```
+
+2. Open the project folder:
+
+```bash
+cd Rule_Based_AI_Assistant
+```
+
+3. Run the assistant:
+
+```bash
+python chatbot.py
+```
+
+4. Enter your name and choose an option from the menu.
