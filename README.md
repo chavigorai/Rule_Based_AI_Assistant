@@ -1,28 +1,24 @@
-# 🤖 Smart Rule-Based AI Assistant
+# 🤖 Rule-Based AI Assistant
 
-A Python-based smart assistant that provides multiple useful features through an interactive command-line menu.
+A Python-based Rule-Based AI Assistant that provides multiple useful features through a simple command-line interface.
 
 ## ✨ Features
 
 - 👋 Greeting
 - 📅 Date & Time
-- 🧠 About Artificial Intelligence
+- 🤖 About AI
 - 🧮 Calculator
-- 😂 Joke Generator
+- 😂 Random Joke Generator
 - 🔐 Password Generator
 - 💪 Motivational Quotes
-- 🆘 Help & Assistance
-- 🚪 Exit
+- 🆘 Help Menu
+- 🚪 Exit option
 
 ## 🛠️ Technologies Used
 
 - Python
-- Functions & Modules
-- Conditional Statements
-- Loops
-- Exception Handling
-- Random Module
-- Date & Time Module
+- Python Standard Library
+- Git & GitHub
 
 ## 📁 Project Structure
 
@@ -30,11 +26,12 @@ A Python-based smart assistant that provides multiple useful features through an
 Rule_Based_AI_Assistant/
 │
 ├── chatbot.py
-├── calculator.py
-├── greeting.py
-├── ai_info.py
-├── jokes.py
-├── date_time_utils.py
-├── password_generator.py
 ├── chatbot_backup.py
-└── README.md
+├── greeting.py
+├── datetime_utils.py
+├── ai_info.py
+├── calculator.py
+├── jokes.py
+├── password_generator.py
+├── README.md
+└── .gitignore
