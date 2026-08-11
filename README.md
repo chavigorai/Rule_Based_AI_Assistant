@@ -35,3 +35,15 @@ Rule_Based_AI_Assistant/
 ├── password_generator.py
 ├── README.md
 └── .gitignore
+## ✨ Features
+
+- 👋 Personalized Greeting
+- 🕒 Date & Time Display
+- 🤖 AI Information
+- 🧮 Basic Calculator
+- 😂 Joke Generator
+- 🔐 Random Password Generator
+- 💪 Motivational Quotes
+- 🆘 Help Menu
+- 🚪 Exit Option
+- 📋 Interactive Command-Line Menu
